@@ -918,5 +918,15 @@
     "nothingToRelease": 126,
     "unreleasedPrs": 44,
     "awaitingIssues": 5
+  },
+  {
+    "date": "2026-11-29",
+    "repoCount": 184,
+    "unreleasedWork": 23,
+    "aged": 3,
+    "neverReleased": 35,
+    "nothingToRelease": 126,
+    "unreleasedPrs": 44,
+    "awaitingIssues": 5
   }
 ]
